@@ -1,0 +1,33 @@
+databaseChangeLog:
+  - changeSet:
+      id: 005-seed-access-control
+      author: ingpiseth
+      changes:
+        - sql:
+            sql: |
+              INSERT INTO access_permission(code, name, module, active)
+              VALUES
+                ('PROPERTY_CREATE', 'Create property', 'PROPERTY', true),
+                ('PROPERTY_UPDATE', 'Update property', 'PROPERTY', true),
+                ('PROPERTY_APPROVE', 'Approve property', 'PROPERTY', true),
+                ('ROOM_CREATE', 'Create room', 'ROOM', true),
+                ('ROOM_UPDATE', 'Update room', 'ROOM', true),
+                ('ROOM_DELETE', 'Delete room', 'ROOM', true),
+                ('ROOM_APPROVE', 'Approve room', 'ROOM', true),
+                ('MEDIA_UPLOAD', 'Upload media', 'MEDIA', true),
+                ('MEDIA_DELETE', 'Delete media', 'MEDIA', true),
+                ('OWNER_VERIFY', 'Verify owner', 'OWNER', true),
+                ('SUBSCRIPTION_MANAGE', 'Manage subscription', 'SUBSCRIPTION', true),
+                ('REFERENCE_DATA_MANAGE', 'Manage reference data', 'REFERENCE_DATA', true),
+                ('ADDRESS_MANAGE', 'Manage address', 'ADDRESS', true),
+                ('REPORT_REVIEW', 'Review report', 'REPORT', true)
+              ON CONFLICT (code) DO NOTHING;
+
+              INSERT INTO access_role(code, name, role_type, scope_type, system_role, active)
+              VALUES
+                ('SYSTEM_ADMIN', 'System Admin', 'SYSTEM_ADMIN', 'GLOBAL', true, true),
+                ('PLATFORM_STAFF', 'Platform Staff', 'PLATFORM_STAFF', 'GLOBAL', true, true),
+                ('PROPERTY_OWNER', 'Property Owner', 'PROPERTY_OWNER', 'OWNER', true, true),
+                ('PROPERTY_MANAGER', 'Property Manager', 'OWNER_STAFF', 'PROPERTY', true, true),
+                ('VISITOR', 'Visitor', 'VISITOR', 'GLOBAL', true, true)
+              ON CONFLICT (code) DO NOTHING;

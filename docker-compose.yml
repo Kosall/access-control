@@ -1,0 +1,20 @@
+services:
+  access-postgres:
+    image: postgres:17-alpine
+    container_name: access-postgres
+    environment:
+      POSTGRES_DB: access_control
+      POSTGRES_USER: roomsystem
+      POSTGRES_PASSWORD: Roomsystem@2026
+    ports:
+      - "5442:5432"
+    networks:
+      - pisethjavaschool-dev-net
+    volumes:
+      - access-postgres-data:/var/lib/postgresql/data
+
+volumes:
+  access-postgres-data:
+networks:
+  pisethjavaschool-dev-net:
+    external: true
