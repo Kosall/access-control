@@ -1,0 +1,15 @@
+code,name,module,active
+PROPERTY_CREATE,Create property,PROPERTY,true
+PROPERTY_UPDATE,Update property,PROPERTY,true
+PROPERTY_APPROVE,Approve property,PROPERTY,true
+ROOM_CREATE,Create room,ROOM,true
+ROOM_UPDATE,Update room,ROOM,true
+ROOM_DELETE,Delete room,ROOM,true
+ROOM_APPROVE,Approve room,ROOM,true
+MEDIA_UPLOAD,Upload media,MEDIA,true
+MEDIA_DELETE,Delete media,MEDIA,true
+OWNER_VERIFY,Verify owner,OWNER,true
+SUBSCRIPTION_MANAGE,Manage subscription,SUBSCRIPTION,true
+REFERENCE_DATA_MANAGE,Manage reference data,REFERENCE_DATA,true
+ADDRESS_MANAGE,Manage address,ADDRESS,true
+REPORT_REVIEW,Review report,REPORT,true

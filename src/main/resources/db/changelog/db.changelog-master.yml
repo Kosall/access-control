@@ -6,8 +6,10 @@ databaseChangeLog:
   - include:
       file: db/changelog/changes/002-create-access-role.yml
   - include:
-      file: db/changelog/changes/003-create-role-permission.yml
+      file: db/changelog/changes/003-create-role-permissions.yml
   - include:
       file: db/changelog/changes/004-create-user-role.yml
+#  - include:
+#      file: db/changelog/changes/005-seed-access-control.yml
   - include:
-      file: db/changelog/changes/005-seed-access-control.yml
+      file: db/changelog/changes/005-seed-access-controls.yml

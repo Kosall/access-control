@@ -1,0 +1,6 @@
+code,name,role_type,scope_type,system_role,active
+SYSTEM_ADMIN,System Admin,SYSTEM_ADMIN,GLOBAL,true,true
+PLATFORM_STAFF,Platform Staff,PLATFORM_STAFF,GLOBAL,true,true
+PROPERTY_OWNER,Property Owner,PROPERTY_OWNER,OWNER,true,true
+PROPERTY_MANAGER,Property Manager,OWNER_STAFF,PROPERTY,true,true
+VISITOR,Visitor,VISITOR,GLOBAL,true,true
