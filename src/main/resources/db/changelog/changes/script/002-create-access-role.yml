@@ -1,10 +1,10 @@
 databaseChangeLog:
   - changeSet:
-      id: 001-create-access-permission
+      id: 002-create-access-role
       author: ingpiseth
       changes:
         - createTable:
-            tableName: access_permission
+            tableName: access_role
             columns:
               - column:
                   name: id
@@ -27,8 +27,19 @@ databaseChangeLog:
                   name: description
                   type: varchar(500)
               - column:
-                  name: module
+                  name: role_type
                   type: varchar(50)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: scope_type
+                  type: varchar(50)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: system_role
+                  type: boolean
+                  defaultValueBoolean: false
                   constraints:
                     nullable: false
               - column:
@@ -53,14 +64,16 @@ databaseChangeLog:
                   name: updated_by
                   type: uuid
         - addUniqueConstraint:
-            tableName: access_permission
+            tableName: access_role
             columnNames: code
-            constraintName: uk_access_permission_code
+            constraintName: uk_access_role_code
         - createIndex:
-            tableName: access_permission
-            indexName: idx_access_permission_module_active
+            tableName: access_role
+            indexName: idx_access_role_type_scope_active
             columns:
               - column:
-                  name: module
+                  name: role_type
+              - column:
+                  name: scope_type
               - column:
                   name: active

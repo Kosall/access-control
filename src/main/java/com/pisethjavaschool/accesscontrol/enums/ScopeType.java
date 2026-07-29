@@ -3,5 +3,9 @@ package com.pisethjavaschool.accesscontrol.enums;
 public enum ScopeType {
     GLOBAL,
     OWNER,
-    PROPERTY
+    PROPERTY,
+    ORGANIZATION,
+    RESTAURANT,
+    KTV,
+    BRANCH
 }

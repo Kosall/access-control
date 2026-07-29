@@ -10,5 +10,12 @@ public enum AccessModule {
     ADDRESS,
     MODERATION,
     REPORT,
-    SYSTEM
+    SYSTEM,
+    USER,
+    ACCESS_CONTROL,
+    RESTAURANT,
+    KTV,
+    MENU,
+    BOOKING,
+    PAYMENT
 }
