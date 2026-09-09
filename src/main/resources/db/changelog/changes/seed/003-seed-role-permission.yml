@@ -4,7 +4,7 @@ databaseChangeLog:
       author: ingpiseth
       changes:
         - loadData:
-            file: ../../data/role_permissions.csv
+            file: ../../data/role-permissions.csv
             relativeToChangelogFile: true
             tableName: role_permission
             separator: ","

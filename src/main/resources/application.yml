@@ -3,13 +3,13 @@ spring:
     name: access-control-service
   r2dbc:
     url: r2dbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:access_control}
-    username: ${DB_USERNAME:roomsystem}
-    password: ${DB_PASSWORD:Roomsystem@2026}
+    username: ${DB_USERNAME:MAKARAKOSAL}
+    password: ${DB_PASSWORD:MAKARAKOSAL0001}
   liquibase:
     enabled: true
     url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:access_control}
-    user: ${DB_USERNAME:roomsystem}
-    password: ${DB_PASSWORD:Roomsystem@2026}
+    user: ${DB_USERNAME:MAKARAKOSAL}
+    password: ${DB_PASSWORD:MAKARAKOSAL0001}
     change-log: classpath:db/changelog/db.changelog-master.yml
   
 server:
